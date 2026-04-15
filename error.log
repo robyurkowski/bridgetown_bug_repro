@@ -1,0 +1,81 @@
+[32m[Bridgetown][0m           Starting: Bridgetown v[35m2.1.2[0m (codename "[33mFestive River City[0m")
+[32m[Bridgetown][0m                     
+[32m[Bridgetown][0m    Booting Puma at: [35mhttp://0.0.0.0:4000[0m
+[32m[Bridgetown][0m                     
+[35m[Server][0m Puma starting in single mode...
+[35m[Server][0m * Puma version: 7.2.0 ("On The Corner")
+[35m[Server][0m * Ruby version: ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [x86_64-linux]
+[35m[Server][0m *  Min threads: 5
+[35m[Server][0m *  Max threads: 5
+[35m[Server][0m *  Environment: development
+[35m[Server][0m *          PID: 1281387
+[35m[Server][0m * Listening on http://0.0.0.0:4000
+[35m[Server][0m Use Ctrl-C to stop
+[34m[Frontend] [0mnpm run esbuild-dev
+[34m[Frontend] [0m
+[34m[Frontend] [0m> bridgetown_bug_repro@1.0.0 esbuild-dev
+[34m[Frontend] [0m> node esbuild.config.js --watch
+[34m[Frontend] [0m
+[34m[Frontend] [0mesbuild: frontend bundling started...
+[34m[Frontend] [0mesbuild: frontend bundling complete!
+[34m[Frontend] [0mesbuild: entrypoints processed:
+[34m[Frontend] [0m         - index.NS2NXCKO.js: 153B
+[34m[Frontend] [0m         - index.NAQUDQA6.css: 4.48KB
+[32m[Bridgetown][0m        Environment: [36mdevelopment[0m
+[32m[Bridgetown][0m             Source: /home/rob/Sites/b/bridgetown_bug_repro/src
+[32m[Bridgetown][0m        Destination: /home/rob/Sites/b/bridgetown_bug_repro/output
+[32m[Bridgetown][0m     Custom Plugins: /home/rob/Sites/b/bridgetown_bug_repro/plugins
+[32m[Bridgetown][0m         Generating… 
+[32m[Bridgetown][0m         Pagination: disabled. Enable in site config with pagination:\n enabled: true
+[32m[Bridgetown][0m [31m  Conversion error: Bridgetown::Converters::ERBTemplates encountered an error while converting `_posts/2026-04-15-welcome-to-bridgetown.md'[0m
+/home/rob/.gem/ruby/3.4.8/gems/streamlined-0.6.2/lib/streamlined/renderable.rb:8:in 'initialize': wrong number of arguments (given 1, expected 0) (ArgumentError)
+	from /home/rob/.gem/ruby/3.4.8/gems/serbea-2.4.1/lib/serbea/helpers.rb:7:in 'String.new'
+	from /home/rob/.gem/ruby/3.4.8/gems/serbea-2.4.1/lib/serbea/helpers.rb:7:in 'String#html_safe'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/template_view.rb:121:in 'Bridgetown::TemplateView#render'
+	from /home/rob/Sites/b/bridgetown_bug_repro/src/_layouts/default.erb:7:in 'Tilt::CompiledTemplates#__tilt_1720'
+	from /home/rob/.gem/ruby/3.4.8/gems/tilt-2.7.0/lib/tilt/template.rb:394:in 'UnboundMethod#bind_call'
+	from /home/rob/.gem/ruby/3.4.8/gems/tilt-2.7.0/lib/tilt/template.rb:394:in 'Tilt::Template#evaluate_method'
+	from /home/rob/.gem/ruby/3.4.8/gems/tilt-2.7.0/lib/tilt/template.rb:266:in 'Tilt::Template#evaluate'
+	from /home/rob/.gem/ruby/3.4.8/gems/tilt-2.7.0/lib/tilt/template.rb:134:in 'Tilt::Template#render'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/converters/erb_templates.rb:183:in 'Bridgetown::Converters::ERBTemplates#convert'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/concerns/transformable.rb:50:in 'block in Bridgetown::Transformable#transform_with_layout'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/concerns/transformable.rb:45:in 'Array#each'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/concerns/transformable.rb:45:in 'Enumerable#inject'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/concerns/transformable.rb:45:in 'Bridgetown::Transformable#transform_with_layout'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/resource/transformer.rb:102:in 'block in Bridgetown::Resource::Transformer#place_into_layouts'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/resource/transformer.rb:101:in 'Array#each'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/resource/transformer.rb:101:in 'Bridgetown::Resource::Transformer#place_into_layouts'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/resource/transformer.rb:47:in 'block in Bridgetown::Resource::Transformer#process!'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/resource/base.rb:183:in 'Bridgetown::Resource::Base#around_hook'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/resource/transformer.rb:37:in 'Bridgetown::Resource::Transformer#process!'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/resource/base.rb:159:in 'block in Bridgetown::Resource::Base#transform!'
+	from /home/rob/.gem/ruby/3.4.8/gems/signalize-1.3.1/lib/signalize.rb:607:in 'Signalize::Effect#_callback'
+	from /home/rob/.gem/ruby/3.4.8/gems/signalize-1.3.1/lib/signalize.rb:660:in 'Signalize::API#effect'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/resource/base.rb:151:in 'Bridgetown::Resource::Base#transform!'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/concerns/site/renderable.rb:107:in 'block (3 levels) in Bridgetown::Site::Renderable#render_resources'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/concerns/site/renderable.rb:122:in 'Bridgetown::Site::Renderable#render_with_locale'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/concerns/site/renderable.rb:106:in 'block (2 levels) in Bridgetown::Site::Renderable#render_resources'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/concerns/site/renderable.rb:105:in 'Array#each'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/concerns/site/renderable.rb:105:in 'block in Bridgetown::Site::Renderable#render_resources'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/concerns/site/renderable.rb:104:in 'Hash#each_value'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/concerns/site/renderable.rb:104:in 'Bridgetown::Site::Renderable#render_resources'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/concerns/site/renderable.rb:13:in 'Bridgetown::Site::Renderable#render'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/concerns/site/processable.rb:18:in 'Bridgetown::Site::Processable#process'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/commands/build.rb:76:in 'Bridgetown::Commands::Build#build_site'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/commands/build.rb:53:in 'Bridgetown::Commands::Build#call'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/commands/start.rb:80:in 'block (2 levels) in Bridgetown::Commands::Start#call'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/commands/start.rb:80:in 'Process.fork'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/commands/start.rb:80:in 'block in Bridgetown::Commands::Start#call'
+	from <internal:kernel>:91:in 'Kernel#tap'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/commands/start.rb:73:in 'Bridgetown::Commands::Start#call'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/lib/bridgetown-core/commands/application.rb:64:in 'Bridgetown::Commands::Application#call'
+	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/bin/bridgetown:34:in '<top (required)>'
+	from ./bin/bridgetown:16:in 'Kernel#load'
+	from ./bin/bridgetown:16:in '<main>'
+[35m[Server][0m 127.0.0.1 - - [15/Apr/2026:11:38:49 -0300] "GET / HTTP/1.1" 304 - 0.0001
+[35m[Server][0m 127.0.0.1 - - [15/Apr/2026:11:38:49 -0300] "GET /_bridgetown/static/index.NS2NXCKO.js HTTP/1.1" 200 153 0.0008
+[35m[Server][0m 127.0.0.1 - - [15/Apr/2026:11:38:49 -0300] "GET /_bridgetown/static/index.NAQUDQA6.css HTTP/1.1" 200 4587 0.0006
+[35m[Server][0m 127.0.0.1 - - [15/Apr/2026:11:38:49 -0300] "GET /images/logo.svg HTTP/1.1" 304 - 0.0002
+[35m[Server][0m 127.0.0.1 - - [15/Apr/2026:11:38:53 -0300] "GET / HTTP/1.1" 304 - 0.0001
+[35m[Server][0m 127.0.0.1 - - [15/Apr/2026:11:38:53 -0300] "GET /_bridgetown/static/index.NS2NXCKO.js HTTP/1.1" 304 - 0.0002
+[35m[Server][0m 127.0.0.1 - - [15/Apr/2026:11:38:53 -0300] "GET /_bridgetown/static/index.NAQUDQA6.css HTTP/1.1" 304 - 0.0001

@@ -4,7 +4,7 @@ class Shared::Navbar < Bridgetown::Component
   end
 
   def template
-    html -> { <<~HTML
+    render html -> { <<~HTML
       <header>
         <img src="#{relative_url '/images/logo.svg'}" alt="Logo" />
       </header>
