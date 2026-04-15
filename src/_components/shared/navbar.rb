@@ -5,7 +5,7 @@ class Shared::Navbar < Bridgetown::Component
 
   def template
     render do
-      render html -> { <<~HTML
+      render html(-> { <<~HTML
         <header>
           <img src="#{relative_url '/images/logo.svg'}" alt="Logo" />
         </header>
@@ -18,7 +18,7 @@ class Shared::Navbar < Bridgetown::Component
           </ul>
         </nav>
       HTML
-      }
+      })
     end
   end
 end
