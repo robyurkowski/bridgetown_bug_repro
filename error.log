@@ -8,7 +8,7 @@
 [35m[Server][0m *  Min threads: 5
 [35m[Server][0m *  Max threads: 5
 [35m[Server][0m *  Environment: development
-[35m[Server][0m *          PID: 1283360
+[35m[Server][0m *          PID: 1284758
 [35m[Server][0m * Listening on http://0.0.0.0:4000
 [35m[Server][0m Use Ctrl-C to stop
 [34m[Frontend] [0mnpm run esbuild-dev
