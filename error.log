@@ -8,7 +8,7 @@
 [35m[Server][0m *  Min threads: 5
 [35m[Server][0m *  Max threads: 5
 [35m[Server][0m *  Environment: development
-[35m[Server][0m *          PID: 1281387
+[35m[Server][0m *          PID: 1282106
 [35m[Server][0m * Listening on http://0.0.0.0:4000
 [35m[Server][0m Use Ctrl-C to stop
 [34m[Frontend] [0mnpm run esbuild-dev
@@ -72,10 +72,3 @@
 	from /home/rob/.gem/ruby/3.4.8/gems/bridgetown-core-2.1.2/bin/bridgetown:34:in '<top (required)>'
 	from ./bin/bridgetown:16:in 'Kernel#load'
 	from ./bin/bridgetown:16:in '<main>'
-[35m[Server][0m 127.0.0.1 - - [15/Apr/2026:11:38:49 -0300] "GET / HTTP/1.1" 304 - 0.0001
-[35m[Server][0m 127.0.0.1 - - [15/Apr/2026:11:38:49 -0300] "GET /_bridgetown/static/index.NS2NXCKO.js HTTP/1.1" 200 153 0.0008
-[35m[Server][0m 127.0.0.1 - - [15/Apr/2026:11:38:49 -0300] "GET /_bridgetown/static/index.NAQUDQA6.css HTTP/1.1" 200 4587 0.0006
-[35m[Server][0m 127.0.0.1 - - [15/Apr/2026:11:38:49 -0300] "GET /images/logo.svg HTTP/1.1" 304 - 0.0002
-[35m[Server][0m 127.0.0.1 - - [15/Apr/2026:11:38:53 -0300] "GET / HTTP/1.1" 304 - 0.0001
-[35m[Server][0m 127.0.0.1 - - [15/Apr/2026:11:38:53 -0300] "GET /_bridgetown/static/index.NS2NXCKO.js HTTP/1.1" 304 - 0.0002
-[35m[Server][0m 127.0.0.1 - - [15/Apr/2026:11:38:53 -0300] "GET /_bridgetown/static/index.NAQUDQA6.css HTTP/1.1" 304 - 0.0001
